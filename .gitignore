@@ -1,0 +1,40 @@
+# Flutter & Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+# Dependency lock
+pubspec.lock
+
+# IDE metadata
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+android/gradle/
+android/gradlew
+android/gradlew.bat
+
+# iOS/macOS
+ios/Pods/
+ios/Flutter/
+macos/Flutter/
+
+# Web build
+web/.dart_tool/
+
+# Generated plugin registrants
+**/GeneratedPluginRegistrant.*
+
+# Symbol dump & crash reports
+*.symbols
+
+# Misc
+*.iml
